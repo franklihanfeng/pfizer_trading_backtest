@@ -1,0 +1,225 @@
+{
+  "warning": "SIMULATED PRICES - engine test only, not real PFE results",
+  "source": "synthetic",
+  "data_start": "2015-01-01",
+  "data_end": "2026-11-30",
+  "train_end": "2021-12-31",
+  "oos_start": "2022-01-03",
+  "costs": {
+    "commission_bps": 1.0,
+    "slippage_bps": 4.0,
+    "borrow_bps_annual": 50.0
+  },
+  "meta": {
+    "strategy": "PLACEHOLDER pairs + volatility (not the team's model)",
+    "lead": "PFE",
+    "partner": "MRK",
+    "hedge_ratio": 0.8641646113114967,
+    "train_start": "2015-01-01",
+    "train_end": "2021-12-31"
+  },
+  "no_lookahead_check": {
+    "passed": true,
+    "details": []
+  },
+  "metrics": {
+    "Strategy IS": {
+      "start": "2015-01-01",
+      "end": "2021-12-31",
+      "days": 1827,
+      "total_return": 0.27828549874956576,
+      "cagr": 0.03444472978016533,
+      "ann_vol": 0.052475516450590225,
+      "sharpe": 0.6715907563795891,
+      "sortino": 0.5873023508092095,
+      "max_drawdown": -0.06012943374272184,
+      "calmar": 0.5728430759475525,
+      "daily_win_rate": 0.5132924335378323,
+      "n_trades": 30,
+      "trade_win_rate": 0.7666666666666667,
+      "avg_trade_return": 0.009234695226229116,
+      "avg_holding_days": 16.3,
+      "ann_turnover": 16.55403853053259,
+      "exposure_pct_days": 0.2676518883415435,
+      "avg_gross_when_in": 1.8689397326783241,
+      "total_costs": 0.06912533881956552
+    },
+    "Strategy OOS": {
+      "start": "2022-01-03",
+      "end": "2026-11-30",
+      "days": 1281,
+      "total_return": 0.3549227060545632,
+      "cagr": 0.06157430374770567,
+      "ann_vol": 0.053714956887151805,
+      "sharpe": 1.1393574937268274,
+      "sortino": 0.9872282476908989,
+      "max_drawdown": -0.05692011887735393,
+      "calmar": 1.0817669562563659,
+      "daily_win_rate": 0.5620052770448549,
+      "n_trades": 28,
+      "trade_win_rate": 0.7857142857142857,
+      "avg_trade_return": 0.011811098559040343,
+      "avg_holding_days": 13.535714285714286,
+      "ann_turnover": 19.218538682041753,
+      "exposure_pct_days": 0.29586260733801717,
+      "avg_gross_when_in": 1.7159079995900401,
+      "total_costs": 0.05528712059822928
+    },
+    "PFE buy&hold OOS": {
+      "start": "2022-01-03",
+      "end": "2026-11-30",
+      "days": 1281,
+      "total_return": 0.12050671253716749,
+      "cagr": 0.022635530692471706,
+      "ann_vol": 0.2025926242922675,
+      "sharpe": 0.2115557799532454,
+      "sortino": 0.32750963124970406,
+      "max_drawdown": -0.4138142550992139,
+      "calmar": 0.05469973644828821,
+      "daily_win_rate": 0.5027322404371585,
+      "n_trades": 1,
+      "trade_win_rate": 1.0,
+      "avg_trade_return": 0.12050671253716749,
+      "avg_holding_days": 1281.0,
+      "ann_turnover": 0.0,
+      "exposure_pct_days": 1.0,
+      "avg_gross_when_in": 1.0,
+      "total_costs": 0.0
+    },
+    "No vol component OOS": {
+      "start": "2022-01-03",
+      "end": "2026-11-30",
+      "days": 1281,
+      "total_return": 0.3529472663616233,
+      "cagr": 0.06126965070082946,
+      "ann_vol": 0.03877451295928562,
+      "sharpe": 1.5531452913391293,
+      "sortino": 1.5758619901729343,
+      "max_drawdown": -0.040349903708133295,
+      "calmar": 1.518458411797384,
+      "daily_win_rate": 0.5649202733485194,
+      "n_trades": 32,
+      "trade_win_rate": 0.84375,
+      "avg_trade_return": 0.01004248311665868,
+      "avg_holding_days": 13.71875,
+      "ann_turnover": 12.19672131147541,
+      "exposure_pct_days": 0.34270101483216237,
+      "avg_gross_when_in": 1.0,
+      "total_costs": 0.03534865278125768
+    },
+    "Vol sizing only OOS": {
+      "start": "2022-01-03",
+      "end": "2026-11-30",
+      "days": 1281,
+      "total_return": 0.42637746967191603,
+      "cagr": 0.07236148458921354,
+      "ann_vol": 0.05688430713450352,
+      "sharpe": 1.2567310126185245,
+      "sortino": 1.1775703472837618,
+      "max_drawdown": -0.07790193161025583,
+      "calmar": 0.928879208685592,
+      "daily_win_rate": 0.5626423690205011,
+      "n_trades": 32,
+      "trade_win_rate": 0.8125,
+      "avg_trade_return": 0.012032689523483672,
+      "avg_holding_days": 13.71875,
+      "ann_turnover": 20.86309624506639,
+      "exposure_pct_days": 0.34270101483216237,
+      "avg_gross_when_in": 1.6617622476472589,
+      "total_costs": 0.06024423251918685
+    },
+    "Vol sizing + regime filter OOS": {
+      "start": "2022-01-03",
+      "end": "2026-11-30",
+      "days": 1281,
+      "total_return": 0.3549227060545632,
+      "cagr": 0.06157430374770567,
+      "ann_vol": 0.053714956887151805,
+      "sharpe": 1.1393574937268274,
+      "sortino": 0.9872282476908989,
+      "max_drawdown": -0.05692011887735393,
+      "calmar": 1.0817669562563659,
+      "daily_win_rate": 0.5620052770448549,
+      "n_trades": 28,
+      "trade_win_rate": 0.7857142857142857,
+      "avg_trade_return": 0.011811098559040343,
+      "avg_holding_days": 13.535714285714286,
+      "ann_turnover": 19.218538682041753,
+      "exposure_pct_days": 0.29586260733801717,
+      "avg_gross_when_in": 1.7159079995900401,
+      "total_costs": 0.05528712059822928
+    }
+  },
+  "sensitivity": {
+    "is_sharpe": {
+      "20": {
+        "1.5": 0.28,
+        "2.0": 0.35,
+        "2.5": 0.65,
+        "3.0": 0.23
+      },
+      "40": {
+        "1.5": 0.58,
+        "2.0": 0.51,
+        "2.5": 0.78,
+        "3.0": 0.69
+      },
+      "60": {
+        "1.5": 0.61,
+        "2.0": 0.67,
+        "2.5": 0.83,
+        "3.0": 0.88
+      },
+      "90": {
+        "1.5": 0.95,
+        "2.0": 1.02,
+        "2.5": 0.55,
+        "3.0": NaN
+      },
+      "120": {
+        "1.5": 1.09,
+        "2.0": 0.69,
+        "2.5": 0.66,
+        "3.0": 0.06
+      }
+    },
+    "oos_sharpe": {
+      "20": {
+        "1.5": -0.1,
+        "2.0": -0.02,
+        "2.5": 0.09,
+        "3.0": 0.28
+      },
+      "40": {
+        "1.5": 0.66,
+        "2.0": 0.78,
+        "2.5": 0.73,
+        "3.0": 0.68
+      },
+      "60": {
+        "1.5": 0.96,
+        "2.0": 1.14,
+        "2.5": 0.78,
+        "3.0": 0.54
+      },
+      "90": {
+        "1.5": 1.23,
+        "2.0": 1.11,
+        "2.5": 1.14,
+        "3.0": 0.62
+      },
+      "120": {
+        "1.5": 1.63,
+        "2.0": 1.23,
+        "2.5": 1.12,
+        "3.0": 0.35
+      }
+    }
+  },
+  "cost_sensitivity_oos_sharpe": {
+    "0bps": 1.32,
+    "5bps": 1.14,
+    "10bps": 0.96,
+    "20bps": 0.6
+  }
+}
